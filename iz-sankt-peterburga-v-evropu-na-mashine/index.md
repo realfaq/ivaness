@@ -40,81 +40,33 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="900"  class="wp-image-3618" src="https://ivaness.com/wp-content/uploads/fed4612a-39d4-41bc-998f-9b941af37ffe.jpg" alt="Квартира во Пскове" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Квартира во Пскове" data-title="Квартира во Пскове" data-description="Квартира во Пскове" srcset="https://ivaness.com/wp-content/uploads/fed4612a-39d4-41bc-998f-9b941af37ffe.jpg 1200w, https://ivaness.com/wp-content/uploads/fed4612a-39d4-41bc-998f-9b941af37ffe-50x38.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="900" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-2bc39b90c6695fad78287932be358293" style="font-size:18px">
-              Странная квартира во Пскове
-            </p>
+![Квартира во Пскове](fed4612a-39d4-41bc-998f-9b941af37ffe.jpg)
+
+*Странная квартира во Пскове*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="900"  class="wp-image-3619" src="https://ivaness.com/wp-content/uploads/954ff21f-97b0-4983-ae6f-4a4a36bf4c84.jpg" alt="Жилье в Пскове" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Жилье в Пскове" data-title="Жилье в Пскове" data-description="Жилье в Пскове" srcset="https://ivaness.com/wp-content/uploads/954ff21f-97b0-4983-ae6f-4a4a36bf4c84.jpg 1200w, https://ivaness.com/wp-content/uploads/954ff21f-97b0-4983-ae6f-4a4a36bf4c84-50x38.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="900" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-e9c4bb255fe94b4e83c767aa9d80034e" style="font-size:18px">
-              Кровать арендованного жилья в Пскове
-            </p>
+![Жилье в Пскове](954ff21f-97b0-4983-ae6f-4a4a36bf4c84.jpg)
+
+*Кровать арендованного жилья в Пскове*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="1600"  class="wp-image-3620" src="https://ivaness.com/wp-content/uploads/714da86a-9d98-4149-aca7-fad96c579bda.jpg" alt="Вот так можно снять квартиру в Пскове" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Вот так можно снять квартиру в Пскове" data-title="Вот так можно снять квартиру в Пскове" data-description="Вот так можно снять квартиру в Пскове" srcset="https://ivaness.com/wp-content/uploads/714da86a-9d98-4149-aca7-fad96c579bda.jpg 1200w, https://ivaness.com/wp-content/uploads/714da86a-9d98-4149-aca7-fad96c579bda-50x67.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="1600" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-b0ec72fb2efa73dd05975bd44f0ea070" style="font-size:18px">
-              Кухня — к сожаленю, душ не виден
-            </p>
+![Вот так можно снять квартиру в Пскове](714da86a-9d98-4149-aca7-fad96c579bda.jpg)
+
+*Кухня — к сожаленю, душ не виден*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="900"  class="wp-image-3621" src="https://ivaness.com/wp-content/uploads/507deabb-548c-4a64-ad4d-af884ad06e8a.jpg" alt="Аренда в Пскове" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Аренда в Пскове" data-title="Аренда в Пскове" data-description="Аренда в Пскове" srcset="https://ivaness.com/wp-content/uploads/507deabb-548c-4a64-ad4d-af884ad06e8a.jpg 1200w, https://ivaness.com/wp-content/uploads/507deabb-548c-4a64-ad4d-af884ad06e8a-50x38.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="900" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-15699fe44f39b8d14e1e28106d15465c" style="font-size:18px">
-              Вот где-то здесь стояла и наша машина
-            </p>
+![Аренда в Пскове](507deabb-548c-4a64-ad4d-af884ad06e8a.jpg)
+
+*Вот где-то здесь стояла и наша машина*
           
         
       
@@ -211,61 +163,25 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3622" src="https://ivaness.com/wp-content/uploads/IMG_20170922_155130.jpg" alt="Зубр на трассе М1 Брест-Минск" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Зубр на трассе М1 Брест-Минск" data-title="Зубр на трассе М1 Брест-Минск" data-description="Зубр на трассе М1 Брест-Минск" srcset="https://ivaness.com/wp-content/uploads/IMG_20170922_155130.jpg 1440w, https://ivaness.com/wp-content/uploads/IMG_20170922_155130-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-3e76ad391f24e0fb4c034f8171056630" style="font-size:16px">
-              Зубры (или бизоны?..) по дороге из Минска в Брест. Я и еще один крутой чувак
-            </p>
+![Зубр на трассе М1 Брест-Минск](IMG_20170922_155130.jpg)
+
+*Зубры (или бизоны?..) по дороге из Минска в Брест. Я и еще один крутой чувак*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3623" src="https://ivaness.com/wp-content/uploads/IMG_20170922_155156.jpg" alt="Зубр на границе Минской и Брестской областей" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Зубр на границе Минской и Брестской областей" data-title="Зубр на границе Минской и Брестской областей" data-description="Зубр на границе Минской и Брестской областей" srcset="https://ivaness.com/wp-content/uploads/IMG_20170922_155156.jpg 1440w, https://ivaness.com/wp-content/uploads/IMG_20170922_155156-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-c826cae5b16e6743d06cf750fcaad540" style="font-size:16px">
-              Или кто-то из нас — зубр, а кто-то — бизон?..
-            </p>
+![Зубр на границе Минской и Брестской областей](IMG_20170922_155156.jpg)
+
+*Или кто-то из нас — зубр, а кто-то — бизон?..*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="950" height="703"  class="wp-image-3624" src="https://ivaness.com/wp-content/uploads/IMG_20170922_161243.jpg" alt="Металлоконструкция "Зубр"" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Металлоконструкция "Зубр"" data-title="Металлоконструкция "Зубр"" data-description="Металлоконструкция "Зубр"" srcset="https://ivaness.com/wp-content/uploads/IMG_20170922_161243.jpg 950w, https://ivaness.com/wp-content/uploads/IMG_20170922_161243-50x37.jpg 50w" sizes="auto, (max-width: 950px) 100vw, 950px" />
-            
-            <meta itemprop="width" content="950" />
-            
-            <meta itemprop="height" content="703" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-e10b7b7cd4a59e0fdf467d7c03cbdef8" style="font-size:16px">
-              Таки он — зубр. Металлоконструкция «ЗУБР»!
-            </p>
+![Металлоконструкция ](IMG_20170922_161243.jpg)
+
+*Таки он — зубр. Металлоконструкция «ЗУБР»!*
           
         
       
@@ -326,101 +242,41 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="900"  class="wp-image-3939" src="https://ivaness.com/wp-content/uploads/d2c71be9-65e6-48f6-8046-4f987c04c147.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="d2c71be9-65e6-48f6-8046-4f987c04c147" srcset="https://ivaness.com/wp-content/uploads/d2c71be9-65e6-48f6-8046-4f987c04c147.jpg 1200w, https://ivaness.com/wp-content/uploads/d2c71be9-65e6-48f6-8046-4f987c04c147-50x38.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="900" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-37338cbf3eac2e6cecf7cfb9b4f4e817" style="font-size:16px">
-              Квартира в Бресте на Хоружей — вполне уютная, особенно — в сравнении с предыдущей
-            </p>
+![](d2c71be9-65e6-48f6-8046-4f987c04c147.jpg)
+
+*Квартира в Бресте на Хоружей — вполне уютная, особенно — в сравнении с предыдущей*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="900"  class="wp-image-3940" src="https://ivaness.com/wp-content/uploads/5817b740-d23b-4ecd-a3cd-7f578bea79e3.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="5817b740-d23b-4ecd-a3cd-7f578bea79e3" srcset="https://ivaness.com/wp-content/uploads/5817b740-d23b-4ecd-a3cd-7f578bea79e3.jpg 1200w, https://ivaness.com/wp-content/uploads/5817b740-d23b-4ecd-a3cd-7f578bea79e3-50x38.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="900" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-0cec83cb223271d04124c39b5f7ddd97" style="font-size:16px">
-              На обратном пути мы, кстати, ее же сняли
-            </p>
+![](5817b740-d23b-4ecd-a3cd-7f578bea79e3.jpg)
+
+*На обратном пути мы, кстати, ее же сняли*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="720" height="540"  class="wp-image-3941" src="https://ivaness.com/wp-content/uploads/e9fb2347-ed7c-4545-b39d-6baa3b7685fb.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="e9fb2347-ed7c-4545-b39d-6baa3b7685fb" srcset="https://ivaness.com/wp-content/uploads/e9fb2347-ed7c-4545-b39d-6baa3b7685fb.jpg 720w, https://ivaness.com/wp-content/uploads/e9fb2347-ed7c-4545-b39d-6baa3b7685fb-50x38.jpg 50w" sizes="auto, (max-width: 720px) 100vw, 720px" />
-            
-            <meta itemprop="width" content="720" />
-            
-            <meta itemprop="height" content="540" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-a8e55f029d6b8975448a143ae06eb941" style="font-size:16px">
-              Колоритная квартира — увы, оба раза получилось лишь посуточно
-            </p>
+![](e9fb2347-ed7c-4545-b39d-6baa3b7685fb.jpg)
+
+*Колоритная квартира — увы, оба раза получилось лишь посуточно*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="1600"  class="wp-image-3942" src="https://ivaness.com/wp-content/uploads/10b07fdb-5ad3-403b-9b68-eb5af97681c1.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="10b07fdb-5ad3-403b-9b68-eb5af97681c1" srcset="https://ivaness.com/wp-content/uploads/10b07fdb-5ad3-403b-9b68-eb5af97681c1.jpg 1200w, https://ivaness.com/wp-content/uploads/10b07fdb-5ad3-403b-9b68-eb5af97681c1-50x67.jpg 50w" sizes="auto, (max-width: 1200px) 100vw, 1200px" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="1600" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-cfc36a5657fa5f4912ad97ec725d2397" style="font-size:16px">
-              Кухня. Довольно сухая
-            </p>
+![](10b07fdb-5ad3-403b-9b68-eb5af97681c1.jpg)
+
+*Кухня. Довольно сухая*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1920" height="1272"  class="wp-image-3948" src="https://ivaness.com/wp-content/uploads/dsc_48361.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 27% 43%;"  data-title="DSC_48361" srcset="https://ivaness.com/wp-content/uploads/dsc_48361.jpg 1920w, https://ivaness.com/wp-content/uploads/dsc_48361-50x33.jpg 50w, https://ivaness.com/wp-content/uploads/dsc_48361-1600x1060.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" />
-            
-            <meta itemprop="width" content="1920" />
-            
-            <meta itemprop="height" content="1272" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-dab9a2c0d091d766ba93bc2857cfb331" style="font-size:16px">
-              Я успокоился. И теперь буду пол ночи работать вместо того, чтобы спать. 🙂
-            </p>
+![](dsc_48361.jpg)
+
+*Я успокоился. И теперь буду пол ночи работать вместо того, чтобы спать. 🙂*
           
         
       
@@ -445,101 +301,41 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3944" src="https://ivaness.com/wp-content/uploads/img_20170923_133920.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_133920" srcset="https://ivaness.com/wp-content/uploads/img_20170923_133920.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_133920-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-29be3c159beb80e7cc12bfe4c8d8ab93" style="font-size:16px">
-              Квартира в центре Бреста
-            </p>
+![](img_20170923_133920.jpg)
+
+*Квартира в центре Бреста*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3945" src="https://ivaness.com/wp-content/uploads/img_20170923_135810.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_135810" srcset="https://ivaness.com/wp-content/uploads/img_20170923_135810.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_135810-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-black-color has-text-color has-link-color wp-elements-93ff4baeab8fdd98c282af7f37a4daae" style="font-size:16px">
-              В первую очередь — сухая кухня, конечно
-            </p>
+![](img_20170923_135810.jpg)
+
+*В первую очередь — сухая кухня, конечно*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3946" src="https://ivaness.com/wp-content/uploads/img_20170923_133930.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_133930" srcset="https://ivaness.com/wp-content/uploads/img_20170923_133930.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_133930-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-ec7c084ac4338298b1a293c07a0921dc" style="font-size:16px">
-              Комната
-            </p>
+![](img_20170923_133930.jpg)
+
+*Комната*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3947" src="https://ivaness.com/wp-content/uploads/img_20170923_134006.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_134006" srcset="https://ivaness.com/wp-content/uploads/img_20170923_134006.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_134006-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-2cdd866b297269e928aed93c4f636b72" style="font-size:16px">
-              Вид с балкона на какую-то стройку
-            </p>
+![](img_20170923_134006.jpg)
+
+*Вид с балкона на какую-то стройку*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3953" src="https://ivaness.com/wp-content/uploads/img_20170923_212407.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_212407" srcset="https://ivaness.com/wp-content/uploads/img_20170923_212407.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_212407-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-0e046cb85199d057d805e077961b8b5e" style="font-size:16px">
-              Вот так выглядит та самая «квартира, где деньги лежат»
-            </p>
+![](img_20170923_212407.jpg)
+
+*Вот так выглядит та самая «квартира, где деньги лежат»*
           
         
       
@@ -568,161 +364,65 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3954" src="https://ivaness.com/wp-content/uploads/img_20170923_174202.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_174202" srcset="https://ivaness.com/wp-content/uploads/img_20170923_174202.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_174202-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-b67428c75de662c8053ffee4f5e4a6e6" style="font-size:16px">
-              Центр Бреста прямо около нашей квартиры
-            </p>
+![](img_20170923_174202.jpg)
+
+*Центр Бреста прямо около нашей квартиры*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3955" src="https://ivaness.com/wp-content/uploads/img_20170923_180913.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_180913" srcset="https://ivaness.com/wp-content/uploads/img_20170923_180913.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_180913-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-ab16eb29f12222c031b5175ffa51d3a4" style="font-size:16px">
-              Продтовары №7. Искал потом Продтовары №6, и таки нашел! По дороге к границе с польским Тересполем. Но сфотографировать из окна машины не успел.
-            </p>
+![](img_20170923_180913.jpg)
+
+*Продтовары №7. Искал потом Продтовары №6, и таки нашел! По дороге к границе с польским Тересполем. Но сфотографировать из окна машины не успел.*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3956" src="https://ivaness.com/wp-content/uploads/brest-foto-goroda-3.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="brest-foto-goroda-3" srcset="https://ivaness.com/wp-content/uploads/brest-foto-goroda-3.jpg 1440w, https://ivaness.com/wp-content/uploads/brest-foto-goroda-3-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-eb760c77276689ee5160c623c0a515dd" style="font-size:16px">
-              Еще немного о продтоварах. Они вообще в Бресте популярны.
-            </p>
+![](brest-foto-goroda-3.jpg)
+
+*Еще немного о продтоварах. Они вообще в Бресте популярны.*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1920" height="1440"  class="wp-image-3957" src="https://ivaness.com/wp-content/uploads/img_20170923_193727.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 15% 40%;"  data-title="IMG_20170923_193727" srcset="https://ivaness.com/wp-content/uploads/img_20170923_193727.jpg 1920w, https://ivaness.com/wp-content/uploads/img_20170923_193727-50x38.jpg 50w, https://ivaness.com/wp-content/uploads/img_20170923_193727-1600x1200.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" />
-            
-            <meta itemprop="width" content="1920" />
-            
-            <meta itemprop="height" content="1440" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-1bc0c92b9e0a88ca348e1557e3a957bb" style="font-size:16px">
-              Чай «ЛистАпад». Белорусский язык такой белорусский
-            </p>
+![](img_20170923_193727.jpg)
+
+*Чай «ЛистАпад». Белорусский язык такой белорусский*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3958" src="https://ivaness.com/wp-content/uploads/img_20170923_195742.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_195742" srcset="https://ivaness.com/wp-content/uploads/img_20170923_195742.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_195742-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-c5461d8a3674016d13a7d2c644a77ef0" style="font-size:16px">
-              Вроде бы это он и есть. Оказался каким-то зеленым
-            </p>
+![](img_20170923_195742.jpg)
+
+*Вроде бы это он и есть. Оказался каким-то зеленым*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3959" src="https://ivaness.com/wp-content/uploads/img_20170923_201419.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_201419" srcset="https://ivaness.com/wp-content/uploads/img_20170923_201419.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_201419-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-ebe71d0831c4375b89d93dbb4bc18ec7" style="font-size:16px">
-              Стильная, модная, молодежная стена в туалете кофейни
-            </p>
+![](img_20170923_201419.jpg)
+
+*Стильная, модная, молодежная стена в туалете кофейни*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3960" src="https://ivaness.com/wp-content/uploads/brest-foto-goroda-4.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="brest-foto-goroda-4" srcset="https://ivaness.com/wp-content/uploads/brest-foto-goroda-4.jpg 1440w, https://ivaness.com/wp-content/uploads/brest-foto-goroda-4-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-1df8dae94ff4e0044ca0877d7b1135bb" style="font-size:16px">
-              В какой бы сервис в той или иной стране я б ни обратился — персонал зачастую попадается тормозной до ужаса. Возможно, конечно, дело в моей нетерпеливой натуре. Но этот чистильщик обуви реально прям вообще не шевелился! Уже стемнело — а я всё сидел.
-            </p>
+![](brest-foto-goroda-4.jpg)
+
+*В какой бы сервис в той или иной стране я б ни обратился — персонал зачастую попадается тормозной до ужаса. Возможно, конечно, дело в моей нетерпеливой натуре. Но этот чистильщик обуви реально прям вообще не шевелился! Уже стемнело — а я всё сидел.*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3961" src="https://ivaness.com/wp-content/uploads/img_20170923_203943.jpg" alt="" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-title="IMG_20170923_203943" srcset="https://ivaness.com/wp-content/uploads/img_20170923_203943.jpg 1440w, https://ivaness.com/wp-content/uploads/img_20170923_203943-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-black-background-color has-text-color has-background has-link-color wp-elements-8e9e54c22cc70729305b47a3e4443b65" style="font-size:14px">
-              Только улыбается, но ничего не делает!
-            </p>
+![](img_20170923_203943.jpg)
+
+*Только улыбается, но ничего не делает!*
           
         
       

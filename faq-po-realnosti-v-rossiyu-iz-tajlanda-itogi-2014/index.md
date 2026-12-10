@@ -46,7 +46,7 @@
 
 <blockquote class="wp-block-quote is-style-thumbs-up is-layout-flow wp-block-quote-is-layout-flow">
   <p>
-    <img loading="lazy" decoding="async" height="143" width="144" title="«Соционики нет!» больше нет!" style="float: right;" src="https://ivaness.com/wp-content/uploads/socioniki-net.png" alt="Соционики нет!" /><strong>Сайта «Соционики нет» больше нет, зато есть новый форум «FAQ по реальности»! Вы с нами?..</strong>
+    <img loading="lazy" decoding="async" height="143" width="144" title="«Соционики нет!» больше нет!" style="float: right;" src="socioniki-net.png" alt="Соционики нет!" /><strong>Сайта «Соционики нет» больше нет, зато есть новый форум «FAQ по реальности»! Вы с нами?..</strong>
   </p>
   
   <p>

@@ -40,121 +40,49 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3603" src="https://ivaness.com/wp-content/uploads/IMG_20170925_015648.jpg" alt="Квартира, Вроцлав, Польша" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Квартира, Вроцлав, Польша" data-title="Квартира, Вроцлав, Польша" data-description="Квартира, Вроцлав, Польша" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-dbfa92d0c717b1e14cdd63edd29d4232" style="font-size:20px">
-              <strong>Квартира (Вроцлав) — сухая кухня</strong>
-            </p>
+![Квартира, Вроцлав, Польша](IMG_20170925_015648.jpg)
+
+*<strong>Квартира (Вроцлав) — сухая кухня</strong>*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3604" src="https://ivaness.com/wp-content/uploads/IMG_20170925_015632.jpg" alt="Снять квартиру, Вроцлав" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Снять квартиру, Вроцлав" data-title="Снять квартиру, Вроцлав" data-description="Снять квартиру, Вроцлав" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-black-color has-text-color has-link-color wp-elements-9f1cf6d34954307ba16d1a7ddfb4f113" style="font-size:20px">
-              Оборотная сторона сухой кухни вроцлавской квартиры
-            </p>
+![Снять квартиру, Вроцлав](IMG_20170925_015632.jpg)
+
+*Оборотная сторона сухой кухни вроцлавской квартиры*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="809"  class="wp-image-3605" src="https://ivaness.com/wp-content/uploads/4f40faef-8279-465d-8c45-32c5c682170d.jpg" alt="Аренда, Вроцлав" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Аренда, Вроцлав" data-title="Аренда, Вроцлав" data-description="Аренда, Вроцлав" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="809" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-black-color has-text-color has-link-color wp-elements-fbd9dbeaf01811f4ba56cb2a713886f3" style="font-size:18px">
-              Сухая кухня полностью с объявления об аренде во Вроцлаве
-            </p>
+![Аренда, Вроцлав](4f40faef-8279-465d-8c45-32c5c682170d.jpg)
+
+*Сухая кухня полностью с объявления об аренде во Вроцлаве*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="960" height="720"  class="wp-image-3606" src="https://ivaness.com/wp-content/uploads/04225b61-2dfb-4a25-b798-edcdadcbae87.jpg" alt="Аренда, Вроцлав" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Аренда, Вроцлав" data-title="Аренда, Вроцлав" data-description="Аренда, Вроцлав" />
-            
-            <meta itemprop="width" content="960" />
-            
-            <meta itemprop="height" content="720" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-black-color has-text-color has-link-color wp-elements-85833cb96e3a554d99c479d58bf67eaf" style="font-size:18px">
-              Комната съемной квартиры во Вроцлаве
-            </p>
+![Аренда, Вроцлав](04225b61-2dfb-4a25-b798-edcdadcbae87.jpg)
+
+*Комната съемной квартиры во Вроцлаве*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="808"  class="wp-image-3607" src="https://ivaness.com/wp-content/uploads/c8c17d39-c2df-440c-864b-f03582cbc23a.jpg" alt="Аренда, Вроцлав" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Аренда, Вроцлав" data-title="Аренда, Вроцлав" data-description="Аренда, Вроцлав" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="808" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-black-color has-text-color has-link-color wp-elements-99d06adc51cfad33b78dd8c4c85cd2a8" style="font-size:18px">
-              Прихожая жилья во Вроцлаве
-            </p>
+![Аренда, Вроцлав](c8c17d39-c2df-440c-864b-f03582cbc23a.jpg)
+
+*Прихожая жилья во Вроцлаве*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1200" height="807"  class="wp-image-3608" src="https://ivaness.com/wp-content/uploads/facdf9b3-a9c9-496e-b136-2366e1fb05fd.jpg" alt="Аренда, Вроцлав" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Аренда, Вроцлав" data-title="Аренда, Вроцлав" data-description="Аренда, Вроцлав" />
-            
-            <meta itemprop="width" content="1200" />
-            
-            <meta itemprop="height" content="807" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-9a65e38452e75df1e2d394c256d2f8dd" style="font-size:18px">
-              Ванная снятой во Вроцлаве квартиры
-            </p>
+![Аренда, Вроцлав](facdf9b3-a9c9-496e-b136-2366e1fb05fd.jpg)
+
+*Ванная снятой во Вроцлаве квартиры*
           
         
       
@@ -183,61 +111,25 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1920" height="1440"  class="wp-image-3610" src="https://ivaness.com/wp-content/uploads/IMG_20170925_144718.jpg" alt="Вроцлав фото" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Вроцлав фото" data-title="Вроцлав фото" data-description="Вроцлав фото" srcset="https://ivaness.com/wp-content/uploads/IMG_20170925_144718.jpg 1920w, https://ivaness.com/wp-content/uploads/IMG_20170925_144718-50x38.jpg 50w, https://ivaness.com/wp-content/uploads/IMG_20170925_144718-1600x1200.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" />
-            
-            <meta itemprop="width" content="1920" />
-            
-            <meta itemprop="height" content="1440" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-43823d0ac4b2e392ddfe7343c67803ff" style="font-size:18px">
-              Вон какие забавные экскурсионные автобусики (а на крайнем правом слайде есть и я сам)
-            </p>
+![Вроцлав фото](IMG_20170925_144718.jpg)
+
+*Вон какие забавные экскурсионные автобусики (а на крайнем правом слайде есть и я сам)*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1920" height="1440"  class="wp-image-3609" src="https://ivaness.com/wp-content/uploads/IMG_20170925_144702.jpg" alt="Вроцлав улицы" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Вроцлав улицы" data-title="Вроцлав улицы" data-description="Вроцлав улицы" srcset="https://ivaness.com/wp-content/uploads/IMG_20170925_144702.jpg 1920w, https://ivaness.com/wp-content/uploads/IMG_20170925_144702-50x38.jpg 50w, https://ivaness.com/wp-content/uploads/IMG_20170925_144702-1600x1200.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" />
-            
-            <meta itemprop="width" content="1920" />
-            
-            <meta itemprop="height" content="1440" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-8c161f9603b81f0639b0d97507fced9b" style="font-size:18px">
-              <strong>Вроцлав — улицы</strong>
-            </p>
+![Вроцлав улицы](IMG_20170925_144702.jpg)
+
+*<strong>Вроцлав — улицы</strong>*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1440" height="1920"  class="wp-image-3611" src="https://ivaness.com/wp-content/uploads/IMG_20170925_142641.jpg" alt="гномы Вроцлава" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="гномы Вроцлава" data-title="гномы Вроцлава" data-description="гномы вроцлава" srcset="https://ivaness.com/wp-content/uploads/IMG_20170925_142641.jpg 1440w, https://ivaness.com/wp-content/uploads/IMG_20170925_142641-50x67.jpg 50w" sizes="auto, (max-width: 1440px) 100vw, 1440px" />
-            
-            <meta itemprop="width" content="1440" />
-            
-            <meta itemprop="height" content="1920" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-0a7d079bd821e85a0d6b07cd75a50a7a" style="font-size:20px">
-              <strong>Гномы Вроцлава</strong>
-            </p>
+![гномы Вроцлава](IMG_20170925_142641.jpg)
+
+*<strong>Гномы Вроцлава</strong>*
           
         
       
@@ -302,41 +194,17 @@
       
         
           
-            <img itemprop="url image" loading="lazy" width="1920" height="1272"  class="wp-image-3602" src="https://ivaness.com/wp-content/uploads/Polsha-ne-ponravilas.jpg" alt="Центр Вроцлава: площадь" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Центр Вроцлава: площадь" data-title="Центр Вроцлава: площадь" data-description="Центр Вроцлава: площадь" />
-            
-            <meta itemprop="width" content="1920" />
-            
-            <meta itemprop="height" content="1272" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-e7cbe3fd7ecb01e96cf5c907551fcc2c" style="font-size:26px">
-              Вот такое впечатление
-            </p>
+![Центр Вроцлава: площадь](Polsha-ne-ponravilas.jpg)
+
+*Вот такое впечатление*
           
         
         
         
           
-            <img itemprop="url image" loading="lazy" width="1920" height="1272"  class="wp-image-3963" src="https://ivaness.com/wp-content/uploads/dsc_4858.jpg" alt="Типичный Вроцлав - что посмотреть?" decoding="async" style="object-fit: cover; object-position: 50% 50%;"  data-caption="Вроцлав - город какой страны? Типичный Вроцлав - что посмотреть?" data-title="Вроцлав - город какой страны? Типичный Вроцлав - что посмотреть?" data-description="Вроцлав - город какой страны? Типичный Вроцлав - что посмотреть?" srcset="https://ivaness.com/wp-content/uploads/dsc_4858.jpg 1920w, https://ivaness.com/wp-content/uploads/dsc_4858-50x33.jpg 50w, https://ivaness.com/wp-content/uploads/dsc_4858-1600x1060.jpg 1600w" sizes="auto, (max-width: 1920px) 100vw, 1920px" />
-            
-            <meta itemprop="width" content="1920" />
-            
-            <meta itemprop="height" content="1272" />
-            
-            
-            
-            
-          
-          
-          
-            <p class="has-text-align-center gutenslider-content-initial has-white-color has-text-color has-link-color wp-elements-4ce5434c3eb0fd410ed3b66e837a5b77" style="font-size:22px">
-              Центр Вроцлава: площадь
-            </p>
+![Типичный Вроцлав - что посмотреть?](dsc_4858.jpg)
+
+*Центр Вроцлава: площадь*
           
         
       

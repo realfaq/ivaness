@@ -12,7 +12,7 @@
 
 Однако дальше мы все же взглянем на «совместимость» в [Дизайне Человека](https://ivaness.com/humandesign/) во всех возможных вариантах — в том числе профилей и типов. Но — заранее понимая всю условность такого подхода.
 
-![humandesign: совместимость типов](manifestor-i-manifestiruyushhij-generator-sovmestimost.jpg)
+![Дизайн Человека: совместимость типов](manifestor-i-manifestiruyushhij-generator-sovmestimost.jpg)
 
 И даже про количество открытых и определенных центров в композите тоже немного поговорим.
 
