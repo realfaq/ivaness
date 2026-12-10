@@ -9,6 +9,8 @@
 
 ![Экзистенциально-Архетипическая Типология](ekzistencialno-arhetipicheskaya-tipologiya.png)
 
+*Экзистенциально-Архетипическая Типология*
+
 Для начала — об экзистенциальных страхах. Если вы о них знаете — можете описательную часть пропустить, и сразу перейти к части «[Агрегатные состояния экзистенциальных страхов][2]«.
 
 ## У экзистенциального страха глаза велики
@@ -61,6 +63,8 @@
 
 ![Экзистенциальный страх Одиночества (Изоляции)](ex-izolyaziya.png)
 
+*Страх Изоляции*
+
 Страх Изоляции мы будем обозначать вот таким символическим значком одиночной камеры.
 
 В том смысле, что где и с кем бы ты ни был — глобально ты все равно один, и стены изоляции друг от друга не разрушить.
@@ -75,6 +79,8 @@
 
 ![Страх свободы](strah-svobody-1.jpg)
 
+*Словно ~~пицца~~ ~~спица~~ птица в небесах*
+
 Но и с тобой может произойти что угодно. Потому, что стабильности тоже нет. 
 
 И гарантий чего-либо нет — потому, что всё контролировать невозможно. И не существует никакой системы знаний о мире, которая бы это позволила. 
@@ -82,6 +88,8 @@
 Может быть судьба слепа и беспощадна?..
 
 ![Экзистенциальный страх Свободы](ex-svoboda.png)
+
+*Страх Свободы*
 
 Страх Свободы мы будем обозначать вот такой «снежинкой» или «розой ветров». Которая на самом деле — вовсе не снежинка, и даже не роза ветров — а множество направлений, в которых можно двигаться.
 
@@ -105,6 +113,8 @@
 
 ![Экзистенциальный страх Бессмысленности](ex-bessmyslennost.png)
 
+*Страх Бессмысленности*
+
 Страх Бессмысленности мы будем обозначать перечеркнутым вектором:
 
 Типа, no way — чего-то глобального, к чему можно было бы стремиться, может просто не существовать.
@@ -126,6 +136,8 @@
 Как тебе такая мысль?
 
 ![Экзистенциальный страх Смерти](ex-smert.png)
+
+*Страх Смерти*
 
 Страх Смерти мы будем обозначать просто — могилкой.
 
@@ -200,37 +212,37 @@
 <table>
   <tr>
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-izolyaziya.png" title="Экзистенциальный страх Одиночества (Изоляции)" />
+      <img decoding="async" src="ex-izolyaziya.png" title="Экзистенциальный страх Одиночества (Изоляции)" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-svoboda.png" title="Экзистенциальный страх Свободы" />
+      <img decoding="async" src="ex-svoboda.png" title="Экзистенциальный страх Свободы" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-bessmyslennost.png" title="Экзистенциальный страх Бессмысленности" />
+      <img decoding="async" src="ex-bessmyslennost.png" title="Экзистенциальный страх Бессмысленности" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-smert.png" title="Экзистенциальный страх Смерти" />
+      <img decoding="async" src="ex-smert.png" title="Экзистенциальный страх Смерти" />
     </td>
   </tr>
   
   <tr>
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" title="Экзистенциальный страх проработан" />
+      <img decoding="async" src="ex-yes.png" title="Экзистенциальный страх проработан" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-down.png" title="Экзистенциальный страх скомпенсирован" />
+      <img decoding="async" src="ex-down.png" title="Экзистенциальный страх скомпенсирован" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" title="Экзистенциальный страх проработан" />
+      <img decoding="async" src="ex-yes.png" title="Экзистенциальный страх проработан" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-up.png" title="Экзистенциальный страх осознан" />
+      <img decoding="async" src="ex-up.png" title="Экзистенциальный страх осознан" />
     </td>
   </tr>
 </table> 
@@ -240,37 +252,37 @@
 <table>
   <tr>
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-izolyaziya.png" />
+      <img decoding="async" src="ex-izolyaziya.png" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-svoboda.png" />
+      <img decoding="async" src="ex-svoboda.png" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-bessmyslennost.png" />
+      <img decoding="async" src="ex-bessmyslennost.png" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-smert.png" />
+      <img decoding="async" src="ex-smert.png" />
     </td>
   </tr>
   
   <tr>
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" />
+      <img decoding="async" src="ex-yes.png" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" />
+      <img decoding="async" src="ex-yes.png" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-up.png" />
+      <img decoding="async" src="ex-up.png" />
     </td>
     
     <td class="has-text-align-center" data-align="center">
-      <img decoding="async" src="/wp-content/uploads/ex-no.png" />
+      <img decoding="async" src="ex-no.png" />
     </td>
   </tr>
 </table> 
@@ -284,19 +296,19 @@
 <table>
   <tr>
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" />
+      <img decoding="async" src="ex-yes.png" />
     </td>
     
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-down.png" />
+      <img decoding="async" src="ex-down.png" />
     </td>
     
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" />
+      <img decoding="async" src="ex-yes.png" />
     </td>
     
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-up.png" />
+      <img decoding="async" src="ex-up.png" />
     </td>
   </tr>
 </table> 
@@ -306,19 +318,19 @@
 <table>
   <tr>
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" />
+      <img decoding="async" src="ex-yes.png" />
     </td>
     
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-yes.png" />
+      <img decoding="async" src="ex-yes.png" />
     </td>
     
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-up.png" />
+      <img decoding="async" src="ex-up.png" />
     </td>
     
     <td>
-      <img decoding="async" src="/wp-content/uploads/ex-no.png" />
+      <img decoding="async" src="ex-no.png" />
     </td>
   </tr>
 </table> 
