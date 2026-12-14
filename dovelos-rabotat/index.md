@@ -224,7 +224,7 @@
 
  [1]: //ivaness.ru/page/sposobnosti-i-zadatki
  [2]: http://ivaness.ru/page/v-dvuhtysyachnom-godu
- [3]: {{< relref "/posts/kompozit-dizajn-cheloveka-sovmestimost" >}}/
+ [3]: {{< ref "/posts/kompozit-dizajn-cheloveka-sovmestimost" >}}/
  [4]: http://ivaness.ru/page/vipassana-v-indii
  [5]: //ivaness.ru/page/kiev-bangkok
  [6]: //ivaness.ru/page/zhizn-na-samui

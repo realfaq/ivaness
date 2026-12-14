@@ -285,6 +285,6 @@ _31 августа 2010_
 
 _Заметка старая, а если бы я выбирал форумный движок сейчас — то скорее всего выбрал бы XenForo. Как некий оптимальный баланс между прогрессивностью и массовостью._
 
- [1]: {{< relref "/about" >}}/
- [2]: {{< relref "/posts/kak-rabotat-v-internete-nachinayuschemu" >}}/
+ [1]: {{< ref "/about" >}}/
+ [2]: {{< ref "/posts/kak-rabotat-v-internete-nachinayuschemu" >}}/
 

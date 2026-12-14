@@ -450,8 +450,8 @@
 
 И вот еще что. Даже если вы не хотите в кетоз, то неплохо поможете своему здоровью даже хотя бы просто убрав из рациона хлебо-булочные изделия и сладости. Совсем убрав, да. Это вот я прям уверяю.
 
- [1]: {{< relref "/categories/humandesign" >}}/
- [2]: {{< relref "/posts/kompensatorika-v-astrologii" >}}/
+ [1]: {{< ref "/categories/humandesign" >}}/
+ [2]: {{< ref "/posts/kompensatorika-v-astrologii" >}}/
  [3]: http://ivaness.ru/page/vipassana-v-indii
- [4]: {{< relref "/posts/doska-sadhu-otzyv" >}}/
+ [4]: {{< ref "/posts/doska-sadhu-otzyv" >}}/
 

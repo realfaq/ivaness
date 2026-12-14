@@ -75,8 +75,8 @@
 Наконец требовательно звонит колокол. Четыре утра.
 
 <p class="has-text-align-right">
-  [Продолжение: Випассана в Индии — первый день <strong>→</strong>]({{< relref "/posts/vipassana-v-indii" >}}/)
+  [Продолжение: Випассана в Индии — первый день <strong>→</strong>]({{< ref "/posts/vipassana-v-indii" >}}/)
 </p>
 
- [1]: {{< relref "/posts/vipassana-chto-eto" >}}/
+ [1]: {{< ref "/posts/vipassana-chto-eto" >}}/
 
