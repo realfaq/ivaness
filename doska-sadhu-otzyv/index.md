@@ -6,7 +6,7 @@ _Не буду много говорить о том, что такое доск
 
 Вы, друзья, наверное помните, как я [компенсировал напряжённые аспекты Плутона и Марса к Луне][1], лёжа на аппликаторе из гвоздиков. Больше того, со временем я стал пробовать на нем ещё и стоять.
 
-Нет, я ни в коем случае не собираюсь говорить, что этот способ [астрологической компенсаторики](https://ivaness.com/kompensatorika-v-astrologii/) не работает. Работает, и ещё как!
+Нет, я ни в коем случае не собираюсь говорить, что этот способ [астрологической компенсаторики]({{< relref "/posts/kompensatorika-v-astrologii" >}}/) не работает. Работает, и ещё как!
 
 Речь о другом.
 
@@ -309,7 +309,7 @@ _Не буду много говорить о том, что такое доск
 
 ![Доска Садху: отзыв](krest-napryazheniya.jpg)
 
- [1]: https://ivaness.com/pluton-luna-kvadrat/
- [2]: https://ivaness.com/koncepciya-realnost/
- [3]: https://ivaness.com/dizajn-cheloveka-kak-zarabatyvat-dengi/
+ [1]: {{< relref "/posts/pluton-luna-kvadrat" >}}/
+ [2]: {{< relref "/posts/koncepciya-realnost" >}}/
+ [3]: {{< relref "/posts/dizajn-cheloveka-kak-zarabatyvat-dengi" >}}/
 

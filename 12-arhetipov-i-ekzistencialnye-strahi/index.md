@@ -53,7 +53,7 @@
 
 Что, если никто не станет бесконечно терпеть, любить и поддерживать тебя таким, как ты есть? А будет делать это только до тех пор, пока ты будешь им удобен?..
 
-Что, если не существует [вечной любви, по-настоящему надежной крепкой дружбы](https://ivaness.com/lyubov-ili-druzhba-chto-vazhnee/) безо всяких условий?
+Что, если не существует [вечной любви, по-настоящему надежной крепкой дружбы]({{< relref "/posts/lyubov-ili-druzhba-chto-vazhnee" >}}/) безо всяких условий?
 
 А может любое взаимопонимание и близость — вообще иллюзия наших умов? И по-настоящему тебя никто никогда не поймет? 
 
@@ -585,7 +585,7 @@
 
 _Авторы Экзистенциально-Архетипической Теории (ЭАТ): [Валентина Valchonok](//vk.com/valchonok)_, _[Павел Ivanes$][4]_
 
- [1]: https://ivaness.com/ekzistencialnye-strahi/
+ [1]: {{< relref "/posts/ekzistencialnye-strahi" >}}/
  [2]: #agregatnye-sostoyaniya-ekzistentsialnyh-strahov
  [3]: http://realfaq.ru/uploads/irvin-yalom-ekzistencialnaya-psihoterapiya.doc
  [4]: /me/

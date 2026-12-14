@@ -321,7 +321,7 @@ _29 января 2014_
 
 В любом случае, выбор конкретной платформы — за вами. А общий алгоритм того, как работать и зарабатывать в интренете, я вам дал.
 
- [1]: https://ivaness.com/dizajn-cheloveka-kak-zarabatyvat-dengi/
+ [1]: {{< relref "/posts/dizajn-cheloveka-kak-zarabatyvat-dengi" >}}/
  [2]: http://ivaness.ru/page/kak-zhit-i-ne-rabotat
- [3]: https://ivaness.com/samostoyatelnoe-sozdanie-saita-s-nulya
+ [3]: {{< relref "/posts/samostoyatelnoe-sozdanie-saita-s-nulya" >}}
 

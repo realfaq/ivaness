@@ -93,6 +93,6 @@
 «Очень жарко в Ченнае конце марта», — говорит [Самир](http://ivaness.ru/page/vpervye-v-indii), — «Возьми какую-нибудь другую одежду. Которую не жаль».
 
 <p class="has-text-align-right">
-  [Продолжение: расписание и Випассана — день заезда <strong>→</strong>](https://ivaness.com/raspisanie-vipassana/)
+  [Продолжение: расписание и Випассана — день заезда <strong>→</strong>]({{< relref "/posts/raspisanie-vipassana" >}}/)
 </p>
 

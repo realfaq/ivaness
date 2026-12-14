@@ -104,5 +104,5 @@
 
 Лучшее, что вы можете сделать — просто заранее принять это как специфику своей деятельности. Ну, или вообще не браться.
 
- [1]: https://ivaness.com/12-arhetipov-i-ekzistencialnye-strahi/
+ [1]: {{< relref "/posts/12-arhetipov-i-ekzistencialnye-strahi" >}}/
 
