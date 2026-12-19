@@ -77,5 +77,5 @@ Disallow: /
 User-agent: Amazonbot
 Disallow: /
 
-Sitemap: https://realfaq.github.io/ivaness/sitemap.xml
+Sitemap: https://ivaness.com/sitemap.xml
 Host: ivaness.com
